@@ -310,6 +310,12 @@ Vulnerabilities I discovered and reported. Open an entry for technical details a
 
 ---
 
+## Publications
+
+- **CERT/CC VU#604762**: Credited reporter, November 2026 - **[[LINK](https://kb.cert.org/vuls/id/604762)]**
+
+---
+
 ## Certifications
 
 <table align="center">
