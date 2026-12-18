@@ -19,9 +19,47 @@
 
 ---
 
-## Discovered CVEs (14)
+## Discovered CVEs (16)
 
 Vulnerabilities I discovered and reported. Open an entry for technical details and references.
+
+<details>
+<summary><strong>CVE-2026-154293</strong>: XStream RecordConverter security whitelist bypass leading to remote code execution</summary>
+
+<br>
+
+> **Component:** x-stream/xstream (RecordConverter)  
+>
+> **Severity:** Critical (9.2, CVSS 4.0, CVE.org)  
+> **CVSS Vector:** `CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N`  
+>
+> **CVE Published:** 2026-12-17 (CVE.org)  
+> **Status:** `DISCLOSED`  
+>
+> **References**
+>
+> [CVE.org](https://www.cve.org/CVERecord?id=CVE-2026-154293), [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-154293), [Write-up (GitHub)](https://github.com/tomasilluminati/security-research/blob/main/CVE-2026-154293/README.md)<br><br>
+
+</details>
+
+<details>
+<summary><strong>CVE-2026-154294</strong>: XStream collectionUpdateLimit guard bypass leading to denial of service</summary>
+
+<br>
+
+> **Component:** x-stream/xstream (CollectionConverter)  
+>
+> **Severity:** High (8.7, CVSS 4.0, CVE.org)  
+> **CVSS Vector:** `CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N`  
+>
+> **CVE Published:** 2026-12-17 (CVE.org)  
+> **Status:** `DISCLOSED`  
+>
+> **References**
+>
+> [CVE.org](https://www.cve.org/CVERecord?id=CVE-2026-154294), [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-154294), [Write-up (GitHub)](https://github.com/tomasilluminati/security-research/blob/main/CVE-2026-154294/README.md)<br><br>
+
+</details>
 
 <details>
 <summary><strong>CVE-2026-106550</strong>: Denial of service in node-convict config.set()</summary>
