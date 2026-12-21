@@ -19,9 +19,28 @@
 
 ---
 
-## Discovered CVEs (16)
+## Discovered CVEs (17)
 
 Vulnerabilities I discovered and reported. Open an entry for technical details and references.
+
+<details>
+<summary><strong>CVE-2026-156578</strong>: css-select 6.0.0 through 7.0.0 Denial of Service via Uncached Descendant Combinator</summary>
+
+<br>
+
+> **Component:** fb55/css-select  
+> **Affected Versions:** `>= 6.0.0, <= 7.0.0`  
+> **Severity:** High (8.7, CVSS 4.0, CVE.org)  
+> **CVSS Vector:** `CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N`  
+>
+> **CVE Published:** 2026-12-21 (CVE.org)  
+> **Status:** `DISCLOSED`  
+>
+> **References**
+>
+> [CVE.org](https://www.cve.org/CVERecord?id=CVE-2026-156578), [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-156578), [Write-up (GitHub)](https://github.com/tomasilluminati/security-research/blob/main/CVE-2026-156578/README.md)<br><br>
+
+</details>
 
 <details>
 <summary><strong>CVE-2026-154293</strong>: XStream RecordConverter security whitelist bypass leading to remote code execution</summary>
