@@ -369,7 +369,7 @@ Vulnerabilities I discovered and reported. Open an entry for technical details a
 
 ## Publications
 
-- **CERT/CC VU#604762**: Credited reporter, November 2026 - **[[LINK](https://kb.cert.org/vuls/id/604762)]**
+- **CERT/CC [VU#604762](https://kb.cert.org/vuls/id/604762)**, credited reporter. Unicode filename equivalence flaws on macOS (APFS) affecting libarchive, Deno, setuptools and go-slug. Covered by [Cybernews](https://cybernews.com/security/macos-filename-trick-sensitive-file-overwrite/).
 
 ---
 
