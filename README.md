@@ -125,12 +125,16 @@ Vulnerabilities I discovered and reported. Open an entry for technical details a
 
 > **Component:** libarchive  
 >
+> **Severity:** Medium (6.9, CVSS 4.0, CVE.org)  
+> **CVSS Vector:** `CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N`  
+>
 > **Advisory Published:** 2026-11-16 (CERT/CC)  
+> **CVE Published:** 2026-12-22 (CVE.org)  
 > **Status:** `DISCLOSED`  
 >
 > **References**
 >
-> [Advisory (CERT/CC)](https://kb.cert.org/vuls/id/604762), [Write-up (GitHub)](https://github.com/tomasilluminati/security-research/blob/main/CVE-2026-45110/README.md)<br><br>
+> [CVE.org](https://www.cve.org/CVERecord?id=CVE-2026-45110), [Advisory (CERT/CC)](https://kb.cert.org/vuls/id/604762), [Proposed fix (PR #3359)](https://github.com/libarchive/libarchive/pull/3359), [Write-up (GitHub)](https://github.com/tomasilluminati/security-research/blob/main/CVE-2026-45110/README.md)<br><br>
 
 </details>
 
